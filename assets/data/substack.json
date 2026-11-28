@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-11-22T21:00:17Z",
-  "checked_notes": "2026-11-27T19:53:33Z",
+  "checked_notes": "2026-11-28T18:51:54Z",
   "note": {
-    "url": "https://substack.com/note/c-398157804",
-    "date": "2026-11-27",
-    "time": "2026-11-27T14:04:06Z",
-    "text": "Infrastructure bets in AI rarely wait for proof of demand; they create the conditions demand later grows into. Building the capacity first, before the use case is obvious, looks reckless until the market catches up and the bet looks inevitable in hindsight. Most organizations wait for certainty that never arrives, then pay retail prices for capacity the early movers locked in cheap. The real risk isn't overbuilding too early, it's arriving on time to a market that already closed.",
+    "url": "https://substack.com/note/c-398898392",
+    "date": "2026-11-28",
+    "time": "2026-11-28T14:03:42Z",
+    "text": "The real shift isn't that software gets smarter, it's that software stops needing a screen. When an agent can complete the task directly, the interface humans click through becomes overhead rather than value. Products built around dashboards and menus will quietly lose relevance to products built around intent. The companies that win won't have the best UI, they'll have the least need for one.",
     "image": null
   },
   "posts": [
