@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "checked_articles": "2026-11-22T21:00:17Z",
+  "checked_articles": "2026-11-29T22:07:37Z",
   "checked_notes": "2026-11-29T19:09:51Z",
   "note": {
     "url": "https://substack.com/note/c-399477240",
@@ -10,6 +10,18 @@
     "image": null
   },
   "posts": [
+    {
+      "title": "The Day Your Model Stops Talking And Starts Booking",
+      "url": "https://antoinetranquannam.substack.com/p/the-day-your-model-stops-talking",
+      "date": "2026-11-29",
+      "excerpt": "Every shortcut you take upstream becomes an irreversible action downstream",
+      "paid": true,
+      "image": {
+        "src": "assets/img/substack/post-01ae09c2ac61.webp",
+        "width": 720,
+        "height": 405
+      }
+    },
     {
       "title": "Your AI Won't Crash. It Will Quietly Betray You",
       "url": "https://antoinetranquannam.substack.com/p/your-ai-wont-crash-it-will-quietly",
@@ -54,18 +66,6 @@
       "paid": false,
       "image": {
         "src": "assets/img/substack/post-5db861bfdc48.webp",
-        "width": 720,
-        "height": 405
-      }
-    },
-    {
-      "title": "The RAG That Knew Everything And Decided Nothing",
-      "url": "https://antoinetranquannam.substack.com/p/the-rag-that-knew-everything-and",
-      "date": "2026-11-08",
-      "excerpt": "Why a vector store full of facts still leaves your assistant paralysed — and what to put in the second namespace",
-      "paid": true,
-      "image": {
-        "src": "assets/img/substack/post-f37d71dcb077.webp",
         "width": 720,
         "height": 405
       }
