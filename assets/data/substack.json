@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-11-22T21:00:17Z",
-  "checked_notes": "2026-11-28T18:51:54Z",
+  "checked_notes": "2026-11-29T19:09:51Z",
   "note": {
-    "url": "https://substack.com/note/c-398898392",
-    "date": "2026-11-28",
-    "time": "2026-11-28T14:03:42Z",
-    "text": "The real shift isn't that software gets smarter, it's that software stops needing a screen. When an agent can complete the task directly, the interface humans click through becomes overhead rather than value. Products built around dashboards and menus will quietly lose relevance to products built around intent. The companies that win won't have the best UI, they'll have the least need for one.",
+    "url": "https://substack.com/note/c-399477240",
+    "date": "2026-11-29",
+    "time": "2026-11-29T08:03:43Z",
+    "text": "Every company treats AI trust as a tax on speed, something safety teams make you pay before shipping. Run the actual arithmetic and it flips: an output nobody trusts gets re-verified by three humans downstream, which is slower than just building it right the first time. The real bottleneck was never the model's caution, it was the army of reviewers compensating for its unreliability. Trust isn't the brake pedal here, it's the transmission.",
     "image": null
   },
   "posts": [
