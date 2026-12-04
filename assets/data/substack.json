@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "checked_articles": "2026-11-29T22:07:37Z",
+  "checked_articles": "2026-12-04T08:43:44Z",
   "checked_notes": "2026-12-03T13:17:20Z",
   "note": {
     "url": "https://substack.com/note/c-402915728",
@@ -10,6 +10,18 @@
     "image": null
   },
   "posts": [
+    {
+      "title": "The Single Agent That Tried to Do Everything",
+      "url": "https://antoinetranquannam.substack.com/p/the-single-agent-that-tried-to-do",
+      "date": "2026-12-03",
+      "excerpt": "A monolithic AI agent's slow collapse reveals why autonomous systems need a coordinator, a delegator, and separate workers instead of one do-it-all brain.",
+      "paid": false,
+      "image": {
+        "src": "assets/img/substack/post-61ff9e973e92.webp",
+        "width": 720,
+        "height": 405
+      }
+    },
     {
       "title": "The Day Your Model Stops Talking And Starts Booking",
       "url": "https://antoinetranquannam.substack.com/p/the-day-your-model-stops-talking",
@@ -54,18 +66,6 @@
       "paid": true,
       "image": {
         "src": "assets/img/substack/post-2a4e1aca167d.webp",
-        "width": 720,
-        "height": 405
-      }
-    },
-    {
-      "title": "The Expensive Lesson Behind Every GenAI System That Breaks",
-      "url": "https://antoinetranquannam.substack.com/p/the-expensive-lesson-behind-every",
-      "date": "2026-11-12",
-      "excerpt": "Enterprise AI projects rarely fail because the model is weak — they fail because nobody engineered the system around it.",
-      "paid": false,
-      "image": {
-        "src": "assets/img/substack/post-5db861bfdc48.webp",
         "width": 720,
         "height": 405
       }
