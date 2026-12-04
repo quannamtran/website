@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-12-04T08:43:44Z",
-  "checked_notes": "2026-12-03T13:17:20Z",
+  "checked_notes": "2026-12-04T19:40:49Z",
   "note": {
-    "url": "https://substack.com/note/c-402915728",
-    "date": "2026-12-03",
-    "time": "2026-12-03T08:03:56Z",
-    "text": "A capability claim with no paper trail is just a press release wearing a lab coat. Executives love citing benchmark numbers but go quiet when asked which dataset, which version, which caveat got dropped on the way to the slide deck. Reporters eventually ask the same follow-up questions boards never bothered to ask internally, and by then the gap between what was claimed and what was recorded is the whole story. Trust in a model should be buildable from a paper trail, not from how confident the demo looked.",
+    "url": "https://substack.com/note/c-403986887",
+    "date": "2026-12-04",
+    "time": "2026-12-04T14:03:42Z",
+    "text": "Most enterprise AI scorecards measure how pleased a reviewer is with an output, not whether that output moved a real number in the business. That is a human-approval reward function, not a ground-truth one, and it rewards systems that are good at sounding right over systems that are good at being right. A model or a team optimized to please a reviewer drifts toward confident plausibility long before it drifts toward accuracy. Leaders who keep grading pilots on stakeholder sentiment are training their organizations to reward the appearance of judgment, not judgment itself.",
     "image": null
   },
   "posts": [
