@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-12-04T08:43:44Z",
-  "checked_notes": "2026-12-04T19:40:49Z",
+  "checked_notes": "2026-12-05T19:12:34Z",
   "note": {
-    "url": "https://substack.com/note/c-403986887",
-    "date": "2026-12-04",
-    "time": "2026-12-04T14:03:42Z",
-    "text": "Most enterprise AI scorecards measure how pleased a reviewer is with an output, not whether that output moved a real number in the business. That is a human-approval reward function, not a ground-truth one, and it rewards systems that are good at sounding right over systems that are good at being right. A model or a team optimized to please a reviewer drifts toward confident plausibility long before it drifts toward accuracy. Leaders who keep grading pilots on stakeholder sentiment are training their organizations to reward the appearance of judgment, not judgment itself.",
+    "url": "https://substack.com/note/c-404828550",
+    "date": "2026-12-05",
+    "time": "2026-12-05T14:03:09Z",
+    "text": "A result that cannot be rerun is not a finding, it is an anecdote with better production values. The field keeps rewarding novelty over replication, and that bias quietly accumulates into a body of knowledge nobody can actually verify. Organizations deploying AI on the strength of one impressive demo are often standing on exactly that kind of debt. Credibility compounds the same way capability does, through repetition under scrutiny, not applause at first sight.",
     "image": null
   },
   "posts": [
