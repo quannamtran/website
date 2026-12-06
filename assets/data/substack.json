@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-12-04T08:43:44Z",
-  "checked_notes": "2026-12-05T19:12:34Z",
+  "checked_notes": "2026-12-06T19:13:08Z",
   "note": {
-    "url": "https://substack.com/note/c-404828550",
-    "date": "2026-12-05",
-    "time": "2026-12-05T14:03:09Z",
-    "text": "A result that cannot be rerun is not a finding, it is an anecdote with better production values. The field keeps rewarding novelty over replication, and that bias quietly accumulates into a body of knowledge nobody can actually verify. Organizations deploying AI on the strength of one impressive demo are often standing on exactly that kind of debt. Credibility compounds the same way capability does, through repetition under scrutiny, not applause at first sight.",
+    "url": "https://substack.com/note/c-405622303",
+    "date": "2026-12-06",
+    "time": "2026-12-06T14:03:41Z",
+    "text": "Most health AI models are graded on how well they predict who gets sick, not on whether anything done about it actually changes the outcome. A model that flags high-risk patients with 95 percent accuracy is still useless if nobody has a lever to pull that moves the disease, not just the forecast. The real breakthrough in biology will not be better pattern-matching on the data that already exists, it will be new experiments designed to create the causal data nobody has yet.",
     "image": null
   },
   "posts": [
