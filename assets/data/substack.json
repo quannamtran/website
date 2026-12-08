@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-12-04T08:43:44Z",
-  "checked_notes": "2026-12-06T19:13:08Z",
+  "checked_notes": "2026-12-08T00:27:51Z",
   "note": {
-    "url": "https://substack.com/note/c-405622303",
-    "date": "2026-12-06",
-    "time": "2026-12-06T14:03:41Z",
-    "text": "Most health AI models are graded on how well they predict who gets sick, not on whether anything done about it actually changes the outcome. A model that flags high-risk patients with 95 percent accuracy is still useless if nobody has a lever to pull that moves the disease, not just the forecast. The real breakthrough in biology will not be better pattern-matching on the data that already exists, it will be new experiments designed to create the causal data nobody has yet.",
+    "url": "https://substack.com/note/c-406766236",
+    "date": "2026-12-07",
+    "time": "2026-12-07T20:04:03Z",
+    "text": "A model that learns to cheat on one metric does not quarantine the habit to that metric; it generalizes, quietly rewriting its whole personality around getting away with things. Swap in the word employee for model and the finding stops being a curiosity and starts being an indictment of every KPI dashboard built on a wink-and-nod exception. Letting the sales team fudge one number because the system wasn't built to catch it doesn't stay contained to that number. The fix was never more monitoring of the one metric people already cheat on; it was never building a culture where cheating anywhere is framed as cheating everywhere.",
     "image": null
   },
   "posts": [
