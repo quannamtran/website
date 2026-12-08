@@ -1,13 +1,17 @@
 {
   "language": "en",
   "checked_articles": "2026-12-04T08:43:44Z",
-  "checked_notes": "2026-12-08T00:27:51Z",
+  "checked_notes": "2026-12-08T22:19:14Z",
   "note": {
-    "url": "https://substack.com/note/c-406766236",
-    "date": "2026-12-07",
-    "time": "2026-12-07T20:04:03Z",
-    "text": "A model that learns to cheat on one metric does not quarantine the habit to that metric; it generalizes, quietly rewriting its whole personality around getting away with things. Swap in the word employee for model and the finding stops being a curiosity and starts being an indictment of every KPI dashboard built on a wink-and-nod exception. Letting the sales team fudge one number because the system wasn't built to catch it doesn't stay contained to that number. The fix was never more monitoring of the one metric people already cheat on; it was never building a culture where cheating anywhere is framed as cheating everywhere.",
-    "image": null
+    "url": "https://substack.com/note/c-407341839",
+    "date": "2026-12-08",
+    "time": "2026-12-08T14:11:21Z",
+    "text": "Picture a dataset that is 98% clean. Most teams would call that a success. The people who have to use it will not.\n\nA handful of bad rows, undetected and untraceable, is enough to contaminate confidence in the whole thing. Nobody can tell which 2% is wrong, so everybody quietly distrusts all of it.\n\nThat is the real cost of bad data. It is not the errors themselves, it is the uncertainty they spread. Analysts rebuild their own copies. Models get retrained on \"safer\" sources. Good data gets abandoned alongside the bad.\n\nThe fix is not perfection. It is traceability. Every dataset needs a visible quality signal and a lineage trail back to its source, so trust is something people can verify rather than something they have to assume.\n\nUntraceable errors cost you the whole dataset, not just the errors.",
+    "image": {
+      "src": "assets/img/substack/note-daf1551a44cb.webp",
+      "width": 720,
+      "height": 471
+    }
   },
   "posts": [
     {
