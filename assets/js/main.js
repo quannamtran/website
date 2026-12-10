@@ -97,6 +97,31 @@
     if (menu.classList.contains('is-open') && !header.contains(event.target)) setMenu(false);
   });
 
+  // Course page, phones: a bar with the enrol button appears once the page's own
+  // buttons (top and bottom, marked data-cta-watch) are out of view, and never
+  // over the cookie banner.
+  var sticky = document.querySelector('[data-sticky-cta]');
+  if (sticky && 'IntersectionObserver' in window) {
+    var watched = [].slice.call(document.querySelectorAll('[data-cta-watch]'));
+    var inView = [];
+    var consentBox = document.querySelector('[data-consent]');
+    var updateSticky = function () {
+      var bannerUp = consentBox && !consentBox.hidden;
+      sticky.hidden = inView.length > 0 || window.scrollY < 200 || bannerUp;
+    };
+    var ctaSeen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var i = inView.indexOf(entry.target);
+        if (entry.isIntersecting && i === -1) inView.push(entry.target);
+        if (!entry.isIntersecting && i !== -1) inView.splice(i, 1);
+      });
+      updateSticky();
+    });
+    watched.forEach(function (el) { ctaSeen.observe(el); });
+    if (consentBox) new MutationObserver(updateSticky).observe(consentBox, { attributes: true, attributeFilter: ['hidden'] });
+    window.addEventListener('scroll', updateSticky, { passive: true });
+  }
+
   // Keep the copyright year current.
   var year = String(new Date().getFullYear());
   document.querySelectorAll('[data-year]').forEach(function (el) {
@@ -337,7 +362,7 @@
     document.addEventListener('click', function (event) {
       var el = event.target.closest('a, button');
       if (!el || el.closest('[data-consent]')) return;
-      var type = el.closest('.site-nav') ? 'menu' : el.closest('.social') ? 'social' : el.closest('.lang') ? 'language'
+      var type = /udemy\.com/.test(el.href || '') ? 'udemy' : el.closest('.site-nav') ? 'menu' : el.closest('.social') ? 'social' : el.closest('.lang') ? 'language'
         : el.closest('.site-footer') ? 'footer' : el.closest('[data-carousel]') ? 'carousel' : el.closest('.post__link') ? 'post'
         : el.closest('.note') ? 'note' : el.classList.contains('btn') ? 'button' : 'link';
       var section = el.closest('[data-section]');
