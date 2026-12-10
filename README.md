@@ -11,6 +11,7 @@ It is plain HTML and CSS, with no build step and nothing to install, hosted for 
 | --- | --- |
 | `index.html` | English home page |
 | `fr/index.html` | French home page |
+| `course.html` · `fr/cours.html` | The online course "Think Sharper with GenAI" (Udemy): page built to send visitors to Udemy |
 | `substack.html` · `fr/substack.html` | Substack page: latest note and latest posts (EN · FR), updated every day |
 | `legal.html` · `fr/mentions-legales.html` | Legal notice and privacy policy (EN · FR) |
 | `404.html` | "Page not found" page, in both languages |
@@ -22,6 +23,7 @@ It is plain HTML and CSS, with no build step and nothing to install, hosted for 
 | `assets/img/waves-*.svg` | Flowing lines and data points in sky blue and green, used as background art |
 | `assets/img/share-en-2027.jpg` · `share-fr-2027.jpg` | Preview images shown when the link is shared (made from `tools/og-image.html`). To change them, save under a **new** name and update the `og:image` tags, so LinkedIn fetches the new picture. `og-en.jpg` / `og-fr.jpg` are older copies kept for links already shared. |
 | `assets/img/substack/` · `assets/data/substack.json` | Pictures and data of the Substack page, written by the daily update |
+| `tools/og-course.html` | Share image of the course page (`assets/img/share-course-en.jpg` / `-fr.jpg`) |
 | `tools/linkedin-banner.html` | LinkedIn profile banner (1584×396): open it through a local server and take a screenshot |
 | `tools/update-substack.py` · `tools/render-substack.py` | The daily update: read the agent's archive, then write the page |
 | `.github/workflows/substack.yml` | Runs the daily update on GitHub |
@@ -168,3 +170,14 @@ their mind. The legal pages describe this.
 - Every push to `main` updates the live site within a minute or two.
 - The pages load `style.css` and `main.js` with a version tag (`?v=…`). After changing either file, change that tag in
   the six HTML pages (any new value works), so browsers fetch the new file instead of a cached copy.
+
+## Online course (Udemy)
+
+The course *Think Sharper with GenAI: Critical Thinking for the AI Era* is promoted on `course.html` / `fr/cours.html`,
+in a navy band on the home pages (after "Why it matters now"), and by the Udemy icon in the header of every page.
+All buttons point to `https://www.udemy.com/course/think-sharper-with-genai-critical-thinking-for-the-ai-era/`.
+If you get an instructor referral link or a coupon from Udemy, replace that address everywhere (search and replace
+across the HTML files) so sales through the site count as your referrals.
+
+Clicks to Udemy are counted in Google Analytics as `cta_click` events with `link_type` = `udemy`; `section_id` tells
+which button was used (`course-hero`, `course-learn`, `course-final`, `course` on the home page, header...).

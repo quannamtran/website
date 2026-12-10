@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Share preview of the course page (share-course-en.jpg / share-course-fr.jpg, 1200x630). To regenerate: run
+     "python3 -m http.server" at the site root, open /tools/og-course.html (add ?lang=fr for French) in a 1200x630
+     window and take a screenshot. -->
+<style>
+@font-face { font-family: "RC"; src: url("/assets/fonts/roboto-condensed-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+body { position: relative; width: 1200px; height: 630px; overflow: hidden; color: #f2f6fb; font-family: "Inter";
+  background: radial-gradient(40% 70% at 5% 0%, rgba(120,178,232,.28), rgba(120,178,232,0) 70%),
+              radial-gradient(35% 70% at 95% 100%, rgba(26,138,107,.3), rgba(26,138,107,0) 70%), #0d2240; }
+body::before, body::after { content: ""; position: absolute; left: 0; right: 0; height: 10px; background: #086151; }
+body::before { top: 0; } body::after { bottom: 0; }
+.waves { position: absolute; inset: 0; background: url("/assets/img/waves-dark.svg") center / cover no-repeat; opacity: .35; }
+.text { position: absolute; left: 64px; top: 70px; width: 560px; }
+.pill { display: inline-flex; align-items: center; gap: 12px; padding: 10px 18px; border: 1px solid rgba(242,246,251,.25); border-radius: 999px;
+  background: rgba(255,255,255,.06); color: #a9d2f5; font: 600 19px/1 "RC"; letter-spacing: .14em; text-transform: uppercase; }
+.pill svg { width: 20px; height: 20px; }
+h1 { margin-top: 30px; font: 700 76px/0.98 "RC"; text-transform: uppercase; }
+.sub { width: fit-content; margin-top: 14px; font: 600 34px/1.15 "RC";
+  background: linear-gradient(90deg, #a9d2f5, #b2dbee 50%, #8fdcc4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.facts { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px 22px; color: #c3d1e4; font: 500 21px/1.3 "Inter"; list-style: none; padding: 0; }
+.facts li::before { content: "✓"; margin-right: 8px; color: #7fd6be; font-weight: 700; }
+.url { position: absolute; left: 64px; bottom: 54px; color: #f2f6fb; font: 600 22px/1 "Inter"; padding-bottom: 6px; border-bottom: 2px solid #1a8a6b; }
+.media { position: absolute; right: 56px; top: 150px; width: 500px; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.12), 0 30px 60px -20px rgba(0,0,0,.7); }
+.media img { display: block; width: 100%; }
+.play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; border-radius: 50%; transform: translate(-50%,-50%);
+  background: rgba(13,34,64,.85); box-shadow: 0 0 0 7px rgba(255,255,255,.35); display: grid; place-items: center; padding-left: 5px; }
+</style></head>
+<body>
+  <div class="waves"></div>
+  <div class="text">
+    <p class="pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L5.81 3.573v3.574l6.189-3.574 6.191 3.574V3.573zM5.81 10.148v8.144c0 1.85.589 3.243 1.741 4.234S10.177 24 11.973 24s3.269-.482 4.448-1.474c1.179-.991 1.768-2.439 1.768-4.314v-8.064h-3.242v7.85c0 2.036-1.509 3.055-2.948 3.055-1.428 0-2.947-.991-2.947-3.027v-7.878z"/></svg><span id="pill"></span></p>
+    <h1>Think Sharper with GenAI</h1>
+    <p class="sub">Critical Thinking for the AI Era</p>
+    <ul class="facts" id="facts"></ul>
+  </div>
+  <p class="url" id="url"></p>
+  <div class="media"><img src="/assets/img/course/think-sharper-750.webp" alt=""><span class="play"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
+<script>
+  var fr = new URLSearchParams(location.search).get('lang') === 'fr';
+  document.getElementById('pill').textContent = fr ? 'Formation en ligne sur Udemy' : 'Online course on Udemy';
+  (fr ? ['30 leçons courtes', '1 h 46 de vidéo', 'Tous niveaux', 'Certificat Udemy'] : ['30 short lectures', '1 h 46 min of video', 'All levels', 'Udemy certificate'])
+    .forEach(function (t) { var li = document.createElement('li'); li.textContent = t; document.getElementById('facts').appendChild(li); });
+  document.getElementById('url').textContent = fr ? 'augmenting-decision.com/fr/cours.html' : 'augmenting-decision.com/course.html';
+</script>
+</body></html>
