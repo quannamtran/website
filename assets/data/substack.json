@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "checked_articles": "2026-12-04T08:43:44Z",
+  "checked_articles": "2026-12-11T07:34:44Z",
   "checked_notes": "2026-12-08T22:19:14Z",
   "note": {
     "url": "https://substack.com/note/c-407341839",
@@ -14,6 +14,18 @@
     }
   },
   "posts": [
+    {
+      "title": "Climb From Data To A Decision, One Chart At A Time",
+      "url": "https://antoinetranquannam.substack.com/p/climb-from-data-to-a-decision-one",
+      "date": "2026-12-10",
+      "excerpt": "A practical blueprint for turning raw numbers into charts that inform, explain, and finally move someone to act.",
+      "paid": false,
+      "image": {
+        "src": "assets/img/substack/post-5529c75d8f4c.webp",
+        "width": 720,
+        "height": 405
+      }
+    },
     {
       "title": "The Single Agent That Tried to Do Everything",
       "url": "https://antoinetranquannam.substack.com/p/the-single-agent-that-tried-to-do",
@@ -58,18 +70,6 @@
       "paid": false,
       "image": {
         "src": "assets/img/substack/post-e45ae3684a5c.webp",
-        "width": 720,
-        "height": 405
-      }
-    },
-    {
-      "title": "Stop Optimising the Funnel. Build the Mesh.",
-      "url": "https://antoinetranquannam.substack.com/p/stop-optimising-the-funnel-build",
-      "date": "2026-11-15",
-      "excerpt": "A whole-lifecycle blueprint for product managers moving from linear products to platforms.",
-      "paid": true,
-      "image": {
-        "src": "assets/img/substack/post-2a4e1aca167d.webp",
         "width": 720,
         "height": 405
       }
