@@ -1,17 +1,13 @@
 {
   "language": "en",
   "checked_articles": "2026-12-11T07:34:44Z",
-  "checked_notes": "2026-12-08T22:19:14Z",
+  "checked_notes": "2026-12-12T04:06:18Z",
   "note": {
-    "url": "https://substack.com/note/c-407341839",
-    "date": "2026-12-08",
-    "time": "2026-12-08T14:11:21Z",
-    "text": "Picture a dataset that is 98% clean. Most teams would call that a success. The people who have to use it will not.\n\nA handful of bad rows, undetected and untraceable, is enough to contaminate confidence in the whole thing. Nobody can tell which 2% is wrong, so everybody quietly distrusts all of it.\n\nThat is the real cost of bad data. It is not the errors themselves, it is the uncertainty they spread. Analysts rebuild their own copies. Models get retrained on \"safer\" sources. Good data gets abandoned alongside the bad.\n\nThe fix is not perfection. It is traceability. Every dataset needs a visible quality signal and a lineage trail back to its source, so trust is something people can verify rather than something they have to assume.\n\nUntraceable errors cost you the whole dataset, not just the errors.",
-    "image": {
-      "src": "assets/img/substack/note-daf1551a44cb.webp",
-      "width": 720,
-      "height": 471
-    }
+    "url": "https://substack.com/note/c-410275294",
+    "date": "2026-12-11",
+    "time": "2026-12-11T20:03:36Z",
+    "text": "Every AI budget line still assumes the battle is over knowledge work, while the largest pool of economic value sits in physical labor that no copilot has touched. Roughly half the world's GDP is still people moving, lifting, assembling, and cleaning, and that market doesn't care about token prices or benchmark scores, it cares about uptime and cost per hour. Executives optimizing chat interfaces for white-collar tasks are fighting over the smaller prize while the bigger one gets built in a warehouse.",
+    "image": null
   },
   "posts": [
     {
