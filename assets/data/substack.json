@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-12-11T07:34:44Z",
-  "checked_notes": "2026-12-13T02:46:52Z",
+  "checked_notes": "2026-12-16T04:59:55Z",
   "note": {
-    "url": "https://substack.com/note/c-411080446",
-    "date": "2026-12-12",
-    "time": "2026-12-12T20:03:37Z",
-    "text": "Voice AI teams chase word-error rates down to the decimal, as if a transcript that's 99.3 percent accurate beats one that's 97 percent but actually sounds like it means something. Nobody abandons a call because the assistant mispronounced a word; they abandon it because the assistant never paused, never hesitated, never sounded like it was thinking. The real benchmark for adoption isn't fidelity to the text, it's fidelity to how humans actually sound when they're uncertain. Optimize for flawless and build something nobody wants to keep talking to.",
+    "url": "https://substack.com/note/c-413648569",
+    "date": "2026-12-15",
+    "time": "2026-12-15T20:03:46Z",
+    "text": "Regulatory frameworks built for a borderless technology keep getting drafted as if the winning model will be whichever one answers to the most committees. Meanwhile the real contest is being settled by who controls the factories, the power plants, and the fabs that turn silicon into capability. Treating AI governance as mainly an ethics exercise rather than an industrial one leaves the countries writing the thickest rulebooks dependent on the ones who actually built the thing. Sovereignty, in this race, is measured in megawatts and manufacturing capacity before it's measured in policy papers.",
     "image": null
   },
   "posts": [
