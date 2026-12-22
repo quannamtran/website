@@ -1,13 +1,17 @@
 {
   "language": "en",
   "checked_articles": "2026-12-17T19:40:48Z",
-  "checked_notes": "2026-12-16T04:59:55Z",
+  "checked_notes": "2026-12-22T17:56:40Z",
   "note": {
-    "url": "https://substack.com/note/c-413648569",
-    "date": "2026-12-15",
-    "time": "2026-12-15T20:03:46Z",
-    "text": "Regulatory frameworks built for a borderless technology keep getting drafted as if the winning model will be whichever one answers to the most committees. Meanwhile the real contest is being settled by who controls the factories, the power plants, and the fabs that turn silicon into capability. Treating AI governance as mainly an ethics exercise rather than an industrial one leaves the countries writing the thickest rulebooks dependent on the ones who actually built the thing. Sovereignty, in this race, is measured in megawatts and manufacturing capacity before it's measured in policy papers.",
-    "image": null
+    "url": "https://substack.com/note/c-419394684",
+    "date": "2026-12-22",
+    "time": "2026-12-22T14:17:51Z",
+    "text": "A 5% number rarely looks dramatic. This one should.\n\nA five-point improvement in customer retention can lift profit by up to 95%. Not 5%. Ninety-five.\n\nThe reason is compounding: a retained customer keeps buying, keeps referring, and keeps costing nothing extra to acquire. A churned customer takes all future revenue with them, and the replacement costs far more than the retention would have.\n\nYet most marketing analytics still point outward, toward acquisition funnels and lookalike audiences, while churn models get built last and explained least. That's backwards.\n\nThe highest-leverage number in the business is often the smallest one on the dashboard.\n\nPut churn prediction and retention design at the center of the analytics stack, not the edge of it. Small shifts here outperform almost everything else being measured.\n\nRetention is the smallest input with the largest payoff — stop underfunding it.",
+    "image": {
+      "src": "assets/img/substack/note-b1e327731413.webp",
+      "width": 720,
+      "height": 351
+    }
   },
   "posts": [
     {
