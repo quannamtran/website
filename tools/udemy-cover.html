@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<!-- Udemy instructor profile covers, in the design of the LinkedIn banner (linkedin-banner.html).
+     Desktop: 1440x488 CSS px, screenshot at 2x = 2880x976 (Udemy's recommended size).
+     Mobile: open with ?layout=mobile, 960x860 CSS px, screenshot at 2x = 1920x1720.
+     To regenerate: run "python3 -m http.server" at the site root and screenshot /tools/udemy-cover.html at that size.
+     No website address: Udemy does not allow promotional links on instructor profiles. -->
+<style>
+@font-face { font-family: "RC"; src: url("/assets/fonts/roboto-condensed-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { position: relative; width: 1440px; height: 488px; overflow: hidden; font-family: "Inter"; color: #f2f6fb;
+  background:
+    radial-gradient(38% 90% at 6% 0%, rgba(120,178,232,.28), rgba(120,178,232,0) 70%),
+    radial-gradient(32% 85% at 90% 100%, rgba(26,138,107,.26), rgba(26,138,107,0) 70%),
+    #0d2240; }
+/* The cover's title panel: two teal-green bars */
+body::before, body::after { content: ""; position: absolute; left: 0; right: 0; height: 10px; background: #086151; z-index: 3; }
+body::before { top: 0; } body::after { bottom: 0; }
+.waves { position: absolute; inset: -40px -60px -40px 0; background: url("/assets/img/waves-dark.svg") center / cover no-repeat; opacity: .42;
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0,0,0,.35) 30%, rgba(0,0,0,.15) 55%, #000 100%); }
+
+.course { position: absolute; left: 104px; top: 56px; width: 720px; }
+.pill { display: inline-flex; align-items: center; gap: 12px; padding: 9px 18px 9px 14px; border: 1px solid rgba(242,246,251,.22);
+  border-radius: 999px; background: rgba(255,255,255,.06); color: #a9d2f5; font: 600 17px/1 "RC"; letter-spacing: .16em; text-transform: uppercase; }
+.dot { width: 11px; height: 11px; border-radius: 50%; background: #d17a22; box-shadow: 0 0 0 5px rgba(209,122,34,.22); }
+h1 { margin-top: 20px; font: 700 64px/0.95 "RC"; letter-spacing: .01em; text-transform: uppercase; white-space: nowrap; }
+.grad { background: linear-gradient(90deg, #a9d2f5 0%, #b2dbee 50%, #8fdcc4 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h1 br { display: none; }
+.sub { width: fit-content; margin-top: 12px; font: 600 34px/1.15 "RC"; }
+.loop { display: flex; align-items: center; gap: 14px; margin-top: 22px; color: #c3d1e4; font: 600 18px/1 "RC"; letter-spacing: .14em; text-transform: uppercase; }
+.loop::before { content: ""; width: 38px; height: 3px; background: linear-gradient(90deg, #a9d2f5, #7fd6be); }
+.loop i { color: #7fd6be; font-style: normal; }
+
+.author { position: absolute; right: 104px; top: 40px; display: flex; align-items: center; gap: 30px; }
+.author__text { width: 250px; text-align: right; }
+.author__kicker { color: #c3d1e4; font: 600 15px/1 "RC"; letter-spacing: .16em; text-transform: uppercase; }
+.author__title { margin-top: 10px; font: 700 34px/0.98 "RC"; letter-spacing: .01em; text-transform: uppercase; }
+.author__line { margin-top: 14px; color: #c3d1e4; font: 500 16px/1.45 "Inter"; }
+.author__line .sep { display: none; }
+.author__line b { color: #f2f6fb; font-weight: 600; }
+.author__pub { display: block; margin: 16px 0 0 auto; height: 34px; filter: brightness(0) invert(1); opacity: .92; }
+.book { width: 172px; flex: none; transform: perspective(1400px) rotateY(-14deg); }
+.book img { display: block; width: 100%; border-radius: 2px 5px 5px 2px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 22px 40px -14px rgba(0,0,0,.65), 0 40px 70px -30px rgba(26,138,107,.5); }
+
+.endorsed { position: absolute; left: 104px; right: 104px; bottom: 40px; }
+.endorsed p { color: #c3d1e4; font: 600 15px/1 "RC"; letter-spacing: .16em; text-transform: uppercase; }
+.logos { display: flex; align-items: center; justify-content: space-between; height: 60px; margin-top: 12px; }
+.logos img { display: block; width: auto; }
+.mono { filter: brightness(0) invert(1); opacity: .9; }
+
+/* Mobile cover: 960x860, everything stacked and larger, since Udemy shows it at about 40% on a phone */
+.m body { width: 960px; height: 860px;
+  background:
+    radial-gradient(70% 55% at 0% 0%, rgba(120,178,232,.28), rgba(120,178,232,0) 70%),
+    radial-gradient(60% 50% at 100% 100%, rgba(26,138,107,.28), rgba(26,138,107,0) 70%),
+    #0d2240; }
+.m body::before, .m body::after { height: 14px; }
+.m .waves { -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.3) 40%, rgba(0,0,0,.15) 65%, #000 100%); }
+.m .course { left: 72px; right: 72px; top: 60px; width: auto; }
+.m .pill { gap: 14px; padding: 11px 22px 11px 18px; font-size: 24px; }
+.m .dot { width: 14px; height: 14px; }
+.m h1 { margin-top: 22px; font-size: 96px; line-height: .92; }
+.m h1 br { display: inline; }
+.m .sub { margin-top: 14px; font-size: 44px; }
+.m .loop { display: none; }
+.m .author { left: 72px; right: 72px; top: 404px; flex-direction: row-reverse; justify-content: flex-end; gap: 36px; }
+.m .book { width: 128px; transform: perspective(1400px) rotateY(14deg); }
+.m .author__text { width: auto; text-align: left; }
+.m .author__kicker { font-size: 22px; }
+.m .author__title { margin-top: 10px; font-size: 48px; }
+.m .author__line { margin-top: 12px; font-size: 24px; }
+.m .author__line br { display: none; }
+.m .author__line .sep { display: inline; }
+.m .author__pub { margin: 16px 0 0; height: 40px; }
+.m .endorsed { left: 72px; right: 72px; bottom: 46px; }
+.m .endorsed p { font-size: 22px; }
+.m .logos { flex-wrap: wrap; height: auto; row-gap: 18px; margin-top: 18px; }
+.m .logos img { zoom: 1.2; }
+.m .logos::after { content: ""; flex-basis: 100%; order: 6; }
+.m .logos img:nth-child(n+7) { order: 7; }
+</style>
+<script>if (new URLSearchParams(location.search).get('layout') === 'mobile') document.documentElement.className = 'm';</script>
+</head>
+<body>
+  <div class="waves"></div>
+  <div class="course">
+    <p class="pill"><span class="dot"></span>New course</p>
+    <h1>Think Sharper<br> with <span class="grad">GenAI</span></h1>
+    <p class="sub grad">Critical Thinking for the AI Era</p>
+    <p class="loop">Frame <i>·</i> Assume <i>·</i> Evidence <i>·</i> Challenge <i>·</i> Decide</p>
+  </div>
+  <div class="author">
+    <div class="author__text">
+      <p class="author__kicker">Author of the book</p>
+      <p class="author__title">Augmenting <span class="grad">Decision</span></p>
+      <p class="author__line">Foreword by <b>Kelly Monahan</b><br><span class="sep"> · </span>Coming <b>June 2027</b></p>
+      <img class="author__pub" src="/assets/img/logos/crc-press.webp" alt="CRC Press, Taylor &amp; Francis Group">
+    </div>
+    <div class="book"><img src="/assets/img/cover.webp" alt="Augmenting Decision cover"></div>
+  </div>
+  <div class="endorsed">
+    <p>The book is endorsed by leaders and professors from</p>
+    <div class="logos">
+      <img src="/assets/img/logos/harvard-white.webp" style="height:32px" alt="Harvard University">
+      <img class="mono" src="/assets/img/logos/bcg.webp" style="height:23px" alt="BCG">
+      <img src="/assets/img/logos/nyu-white.webp" style="height:24px" alt="New York University">
+      <img src="/assets/img/logos/insead.webp" style="height:42px" alt="INSEAD">
+      <img class="mono" src="/assets/img/logos/hcli.webp" style="height:40px" alt="Human Capital Leadership Institute">
+      <img class="mono" src="/assets/img/logos/essec.webp" style="height:44px" alt="ESSEC Business School">
+      <img src="/assets/img/logos/sorbonne-white.webp" style="height:47px" alt="Sorbonne Université">
+      <img class="mono" src="/assets/img/logos/polytechnique.webp" style="height:50px" alt="École polytechnique">
+      <img src="/assets/img/logos/sodexo-white.webp" style="height:29px" alt="Sodexo">
+      <img class="mono" src="/assets/img/logos/opella.webp" style="height:24px" alt="Opella">
+      <img class="mono" src="/assets/img/logos/h1.webp" style="height:24px" alt="H1">
+      <img class="mono" src="/assets/img/logos/nextwire.webp" style="height:42px" alt="Nextwire">
+    </div>
+  </div>
+</body></html>
