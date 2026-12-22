@@ -25,6 +25,7 @@ It is plain HTML and CSS, with no build step and nothing to install, hosted for 
 | `assets/img/substack/` · `assets/data/substack.json` | Pictures and data of the Substack page, written by the daily update |
 | `tools/og-course.html` | Share image of the course page (`assets/img/share-course-en.jpg` / `-fr.jpg`) |
 | `tools/linkedin-banner.html` | LinkedIn profile banner (1584×396): open it through a local server and take a screenshot |
+| `tools/udemy-cover.html` | Udemy instructor profile covers: desktop 1440×488 and mobile (`?layout=mobile`) 960×860, screenshot at 2x for 2880×976 and 1920×1720 |
 | `tools/update-substack.py` · `tools/render-substack.py` | The daily update: read the agent's archive, then write the page |
 | `.github/workflows/substack.yml` | Runs the daily update on GitHub |
 | `assets/fonts/` | Roboto Condensed (titles, like the cover's condensed capitals) and Inter (text), served from the site itself (no Google Fonts) |
