@@ -1,17 +1,13 @@
 {
   "language": "en",
   "checked_articles": "2026-12-17T19:40:48Z",
-  "checked_notes": "2026-12-22T17:56:40Z",
+  "checked_notes": "2026-12-23T17:52:07Z",
   "note": {
-    "url": "https://substack.com/note/c-419394684",
-    "date": "2026-12-22",
-    "time": "2026-12-22T14:17:51Z",
-    "text": "A 5% number rarely looks dramatic. This one should.\n\nA five-point improvement in customer retention can lift profit by up to 95%. Not 5%. Ninety-five.\n\nThe reason is compounding: a retained customer keeps buying, keeps referring, and keeps costing nothing extra to acquire. A churned customer takes all future revenue with them, and the replacement costs far more than the retention would have.\n\nYet most marketing analytics still point outward, toward acquisition funnels and lookalike audiences, while churn models get built last and explained least. That's backwards.\n\nThe highest-leverage number in the business is often the smallest one on the dashboard.\n\nPut churn prediction and retention design at the center of the analytics stack, not the edge of it. Small shifts here outperform almost everything else being measured.\n\nRetention is the smallest input with the largest payoff — stop underfunding it.",
-    "image": {
-      "src": "assets/img/substack/note-b1e327731413.webp",
-      "width": 720,
-      "height": 351
-    }
+    "url": "https://substack.com/note/c-420276252",
+    "date": "2026-12-23",
+    "time": "2026-12-23T14:03:55Z",
+    "text": "Every recommendation engine is also a persuasion engine, optimizing for what keeps people engaged rather than what keeps them informed or well. The fix isn't banning the technology, it's measuring the right thing: time well spent instead of time spent, choices someone would endorse in a calm moment instead of choices made in a reactive one. Teams building AI products can audit this today by asking what metric is actually driving the next model update, and whether that metric would survive being said out loud to the people it's shaping.",
+    "image": null
   },
   "posts": [
     {
