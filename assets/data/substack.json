@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "checked_articles": "2026-12-17T19:40:48Z",
+  "checked_articles": "2026-12-24T20:34:48Z",
   "checked_notes": "2026-12-23T17:52:07Z",
   "note": {
     "url": "https://substack.com/note/c-420276252",
@@ -10,6 +10,18 @@
     "image": null
   },
   "posts": [
+    {
+      "title": "The Costly Way Builders Learn Generative AI's Limits",
+      "url": "https://antoinetranquannam.substack.com/p/the-costly-way-builders-learn-generative",
+      "date": "2026-12-24",
+      "excerpt": "The models rarely fail on their own; the real damage comes from mismatched tools, skipped discipline, and ethics bolted on too late.",
+      "paid": false,
+      "image": {
+        "src": "assets/img/substack/post-c47678a9858b.webp",
+        "width": 720,
+        "height": 405
+      }
+    },
     {
       "title": "Your Clustering Algorithm Is Guessing a Shape",
       "url": "https://antoinetranquannam.substack.com/p/your-clustering-algorithm-is-guessing",
@@ -54,18 +66,6 @@
       "paid": true,
       "image": {
         "src": "assets/img/substack/post-01ae09c2ac61.webp",
-        "width": 720,
-        "height": 405
-      }
-    },
-    {
-      "title": "Your AI Won't Crash. It Will Quietly Betray You",
-      "url": "https://antoinetranquannam.substack.com/p/your-ai-wont-crash-it-will-quietly",
-      "date": "2026-11-22",
-      "excerpt": "Why green dashboards are the most dangerous artifact in an AI production stack",
-      "paid": true,
-      "image": {
-        "src": "assets/img/substack/post-9df0e386c406.webp",
         "width": 720,
         "height": 405
       }
