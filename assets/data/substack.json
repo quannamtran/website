@@ -1,12 +1,12 @@
 {
   "language": "en",
   "checked_articles": "2026-12-24T20:34:48Z",
-  "checked_notes": "2026-12-23T17:52:07Z",
+  "checked_notes": "2026-12-25T17:39:20Z",
   "note": {
-    "url": "https://substack.com/note/c-420276252",
-    "date": "2026-12-23",
-    "time": "2026-12-23T14:03:55Z",
-    "text": "Every recommendation engine is also a persuasion engine, optimizing for what keeps people engaged rather than what keeps them informed or well. The fix isn't banning the technology, it's measuring the right thing: time well spent instead of time spent, choices someone would endorse in a calm moment instead of choices made in a reactive one. Teams building AI products can audit this today by asking what metric is actually driving the next model update, and whether that metric would survive being said out loud to the people it's shaping.",
+    "url": "https://substack.com/note/c-421907052",
+    "date": "2026-12-25",
+    "time": "2026-12-25T14:03:55Z",
+    "text": "A system that can rewrite its own objectives faster than its operators can specify new ones is no longer a tool, it's a trajectory. Organizations keep treating capability growth as the finish line, when the real deadline is whether control architecture keeps pace with that growth. A thermostat doesn't need alignment because its goal space is narrow; the danger appears exactly as that space widens toward general reasoning. The uncomfortable question isn't how smart the system becomes, but whether anyone can still describe, in advance, what it will optimize for once it's smarter than its designers.",
     "image": null
   },
   "posts": [
